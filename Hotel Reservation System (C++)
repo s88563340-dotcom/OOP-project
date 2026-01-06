@@ -1,0 +1,124 @@
+1. Introduction
+The Hotel Reservation System is a console-based application developed in C++ using Object-Oriented Programming (OOP) concepts. The purpose of this system is to automate basic hotel operations such as managing rooms, handling customer reservations, and displaying booking details. This project simulates a real-world hotel reservation workflow in a simple and understandable manner.
+________________________________________
+  
+2. Objectives of the Project
+The main objectives of this project are:
+•	To understand and implement Object-Oriented Programming concepts in C++
+•	To manage hotel rooms and their availability
+•	To allow customers to reserve available rooms
+•	To maintain reservation records
+•	To provide a menu-driven interface for easy interaction
+________________________________________
+3. Scope of the Project
+This system is suitable for small hotels or for academic learning purposes. It supports:
+•	Adding new rooms
+•	Viewing all rooms with their status
+•	Making reservations for available rooms
+•	Viewing reservation details
+The project does not include advanced features like file handling, billing for multiple days, or database integration, which can be added in future versions.
+________________________________________
+4. Tools and Technologies Used
+•	Programming Language: C++
+•	Concepts Used: Object-Oriented Programming (OOP)
+•	IDE/Compiler: Dev C++, Code::Blocks, or Visual Studio Code
+•	Libraries Used:
+o	<iostream> for input/output
+o	<vector> for dynamic data storage
+o	<string> for string handling
+________________________________________
+5. OOP Concepts Used
+The following OOP concepts are implemented in this project:
+5.1 Encapsulation
+•	Data members are declared as private or protected
+•	Access is provided through public member functions (getters/setters)
+5.2 Inheritance
+•	The Room class is designed to be a base class
+•	It can be extended in the future for different room types (Single, Deluxe, etc.)
+5.3 Polymorphism
+•	The displayInfo() function in the Room class is declared as virtual
+•	This allows derived room classes to override it in future
+5.4 Abstraction
+•	Complex logic is hidden behind simple class methods
+•	The user interacts only with high-level operations
+________________________________________
+6. Class Description
+6.1 Room Class
+Purpose: Represents a hotel room
+Data Members:
+•	roomNumber – Stores room number
+•	roomType – Stores type of room
+•	pricePerNight – Stores price per night
+•	isAvailable – Stores availability status
+Member Functions:
+•	reserve() – Marks room as booked
+•	release() – Makes room available
+•	displayInfo() – Displays room details
+________________________________________
+6.2 Customer Class
+Purpose: Stores customer information
+Data Members:
+•	name – Customer name
+•	phone – Customer phone number
+Member Functions:
+•	getName()
+•	getPhone()
+________________________________________
+6.3 Reservation Class
+Purpose: Links a customer with a room
+Data Members:
+•	customer – Customer object
+•	room – Pointer to reserved room
+Member Functions:
+•	showReservation() – Displays reservation details
+________________________________________
+6.4 HotelSystem Class
+Purpose: Controls the overall hotel system
+Data Members:
+•	rooms – Vector of Room objects
+•	reservations – Vector of Reservation objects
+Member Functions:
+•	addRoom() – Adds a new room
+•	viewRooms() – Displays all rooms
+•	makeReservation() – Reserves an available room
+•	viewReservations() – Displays all reservations
+________________________________________
+7. Working of the System
+1.	The system displays a menu to the user
+2.	User selects an option
+3.	Based on the choice, the system performs operations like:
+o	Adding rooms
+o	Viewing rooms
+o	Making reservations
+o	Viewing reservation details
+4.	The program runs continuously until the user selects Exit
+________________________________________
+8. Sample Output
+====== HOTEL RESERVATION SYSTEM ======
+1. Add Room
+2. View Rooms
+3. Make Reservation
+4. View Reservations
+5. Exit
+________________________________________
+9. Limitations
+•	No file handling (data is lost after program ends)
+•	No billing for number of days
+•	No user authentication
+•	No error handling for duplicate room numbers
+________________________________________
+10. Future Enhancements
+•	Add file handling or database support
+•	Implement billing system
+•	Add different room subclasses
+•	Add check-in and check-out dates
+•	Improve user interface
+________________________________________
+11. Conclusion
+The Hotel Reservation System is a simple yet effective console-based project that demonstrates the use of Object-Oriented Programming in C++. It helps in understanding real-world problem modeling using classes and objects. This project is ideal for beginners and academic purposes.
+________________________________________
+12. Developer Information
+Name: Saad Ali ; Khizar Tariq
+Program: BS AI \ SE
+University: Abasyn University Islamabad Campus
+
